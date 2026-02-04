@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    padding: 20px;
+  }
+  
+  .container {
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .header {
+    text-align: center;
+    color: #3498db;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+  }
+  
+  input:focus, textarea:focus {
+    border-color: #3498db;
+  }
+  
+  textarea {
+    resize: vertical;
+  }
+  
+  button.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #3498db;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button.submit-btn:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Guruhlar va jadval */
+  .guruh-container {
+    margin-top: 30px;
+    width: 100%;
+    overflow-x: auto;
+  }
+  
+  .guruh {
+    margin-bottom: 30px;
+  }
+  
+  .guruh-header {
+    font-size: 20px;
+    color: #3498db;
+    margin-bottom: 15px;
+    font-weight: 500;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ustunlarning kengligini bir xil bo'lishi uchun */
+  }
+  
+  table th, table td {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    word-wrap: break-word; /* Uzoq so'zlar bo'lsa, ular qatorni uzmasdan to'g'ri chiziqqa o'tadi */
+  }
+  
+  table th {
+    background-color: #f7f9fc;
+    color: #3498db;
+  }
+  
+  table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  table tr:hover {
+    background-color: #eaf2f9;
+  }
+  
+  /* Edit va Delete tugmalari */
+  button.edit-btn {
+    padding: 8px 12px;
+    background-color: #2ecc71; /* Yashil rang */
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button.edit-btn:hover {
+    background-color: #27ae60; /* Yashil rangni biroz qoraytirish */
+  }
+  
+  button.delete-btn {
+    padding: 8px 12px;
+    background-color: #e74c3c; /* Qizil rang */
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button.delete-btn:hover {
+    background-color: #c0392b; /* Qizil rangni biroz qoraytirish */
+  }
+  
